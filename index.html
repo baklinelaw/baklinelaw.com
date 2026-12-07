@@ -126,6 +126,16 @@ h2{font-family:var(--display); font-weight:500; font-size:clamp(1.6rem, 3vw, 2.1
 .steps li{margin-bottom:10px}
 .cta{display:inline-block; margin-top:14px; padding:11px 20px; border:1px solid var(--accent); color:var(--accent); text-decoration:none; font-size:.86rem; letter-spacing:.08em; text-transform:uppercase}
 .cta:hover{background:var(--accent); color:var(--paper)}
+button.cta{background:transparent; font:inherit; font-size:.86rem; letter-spacing:.08em; text-transform:uppercase; cursor:pointer}
+.intake{margin-top:22px; max-width:66ch; display:grid; gap:14px}
+.intake .row{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px}
+.intake label{display:grid; gap:6px; font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; color:var(--ink-soft)}
+.intake input,.intake textarea{font:inherit; font-size:1rem; letter-spacing:0; text-transform:none; color:var(--ink); background:var(--paper); border:1px solid var(--rule); padding:10px 12px; border-radius:0}
+.intake input:focus,.intake textarea:focus{outline:2px solid var(--accent); outline-offset:1px; border-color:var(--accent)}
+.intake .fine{margin:0; font-size:.85rem; color:var(--ink-soft)}
+.intake button.cta{justify-self:start; margin-top:0}
+.hp{position:absolute; left:-9999px; width:1px; height:1px; opacity:0}
+@media (max-width:760px){.intake .row{grid-template-columns:1fr}}
 
 footer{border-top:1px solid var(--rule)}
 footer .wrap{padding-block:30px 40px; font-size:.82rem; color:var(--ink-soft); display:grid; gap:10px}
@@ -243,11 +253,26 @@ footer p{margin:0; max-width:90ch}
         <h2>Engaging the firm</h2>
         <p class="lede">Every new matter starts with a short written inquiry. Here is what happens next.</p>
         <ol class="steps">
-          <li>Write to the firm with your name, the other parties involved, and a few sentences on what happened and when. Do not send confidential details yet.</li>
+          <li>Send the form below with your name, the other parties involved, and a few sentences on what happened and when. Do not send confidential details yet.</li>
           <li>The firm runs a conflict check and, if the matter fits, schedules a consultation.</li>
           <li>If the firm takes the matter, you receive a written engagement agreement before any work begins.</li>
         </ol>
-        <a class="cta" href="mailto:info@baklinelaw.com?subject=New%20matter%20inquiry">Send an inquiry</a>
+        <form class="intake" action="https://formspree.io/f/myejyqpj" method="POST">
+          <input type="hidden" name="_subject" value="New matter inquiry - baklinelaw.com">
+          <div class="row">
+            <label>Name<input type="text" name="name" autocomplete="name" required maxlength="120"></label>
+            <label>Email<input type="email" name="email" autocomplete="email" required maxlength="160"></label>
+          </div>
+          <div class="row">
+            <label>Telephone<input type="tel" name="phone" autocomplete="tel" maxlength="40"></label>
+            <label>Other parties involved<input type="text" name="other_parties" maxlength="200" placeholder="Employer, company or person"></label>
+          </div>
+          <label>Briefly, what happened and when<textarea name="summary" rows="4" maxlength="800" required placeholder="A few sentences. Please do not include confidential details yet."></textarea></label>
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+          <p class="fine">Submitting this form does not create an attorney-client relationship. Please do not send confidential information until the firm confirms in writing that it represents you.</p>
+          <button class="cta" type="submit">Send inquiry</button>
+          <p class="fine">Prefer email? Write to <a href="mailto:info@baklinelaw.com?subject=New%20matter%20inquiry">info@baklinelaw.com</a>.</p>
+        </form>
       </div>
     </div>
   </section>
