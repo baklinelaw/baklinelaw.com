@@ -71,8 +71,9 @@ a:focus-visible{outline:2px solid var(--accent); outline-offset:3px}
 .wrap{max-width:1060px; margin:0 auto}
 
 /* masthead */
-header.mast{border-bottom:1px solid var(--rule)}
-.mast .wrap{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px 32px; padding-block:22px}
+header.mast{border-bottom:1px solid var(--rule); position:sticky; top:0; z-index:10; background:var(--paper); margin-inline:calc(-1 * max(16px, env(safe-area-inset-left, 0px))); padding-inline:max(16px, env(safe-area-inset-left, 0px))}
+section.brief, .hero{scroll-margin-top:90px}
+.mast .wrap{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px 32px; padding-block:16px}
 .wordmark{display:inline-flex; align-items:flex-end; gap:8px; color:var(--ink); text-decoration:none; line-height:1}
 .wordmark img{display:block; height:40px; width:auto}
 .wordmark small{font-family:var(--body); font-weight:500; font-size:.72rem; letter-spacing:.22em; color:var(--ink-soft); padding-bottom:3px}
@@ -134,6 +135,11 @@ footer p{margin:0; max-width:90ch}
   section.brief .wrap{grid-template-columns:1fr; gap:12px; padding-block:44px}
   .practice, .offices, .bio{grid-template-columns:1fr}
   .hero .wrap{padding-block:52px 44px}
+  .mast .wrap{padding-block:10px; gap:6px 18px}
+  .wordmark img{height:30px}
+  nav ul{gap:4px 16px}
+  nav a{font-size:.74rem}
+  section.brief, .hero{scroll-margin-top:120px}
 }
 </style>
 </head>
