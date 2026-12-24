@@ -11,7 +11,7 @@
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta property="og:image" content="https://baklinelaw.com/assets/bakline-logo-blue.png">
-<meta name="description" content="Bakline P.C. is a litigation and counsel practice based in Davis, California, admitted in California, Oregon and Washington. Employment litigation, civil litigation, environmental and administrative law, land use, and nonprofit counsel.">
+<meta name="description" content="Bakline P.C. is a litigation and counsel practice based in Davis, California, admitted in California and Oregon. Employment litigation, civil litigation, environmental and administrative law, land use, and nonprofit counsel.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -25,7 +25,7 @@
   "logo": "https://baklinelaw.com/assets/bakline-logo-blue.png",
   "email": "info@baklinelaw.com",
   "telephone": "+1-530-564-6454",
-  "areaServed": ["California", "Oregon", "Washington"],
+  "areaServed": ["California", "Oregon"],
   "address": [
     {"@type": "PostalAddress", "streetAddress": "2020 Fifth Street, No. 4427", "addressLocality": "Davis", "addressRegion": "CA", "postalCode": "95617", "addressCountry": "US"},
     {"@type": "PostalAddress", "streetAddress": "620 SW Fifth Avenue, No. 900", "addressLocality": "Portland", "addressRegion": "OR", "postalCode": "97204", "addressCountry": "US"},
@@ -114,6 +114,14 @@ h2{font-family:var(--display); font-weight:500; font-size:clamp(1.6rem, 3vw, 2.1
 .creds li{padding:6px 0; border-bottom:1px solid var(--rule); font-size:.94rem}
 .creds li:last-child{border-bottom:0}
 
+.works{border-top:1px solid var(--rule); margin-top:40px; padding-top:28px; display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:32px 48px}
+.works h3{font-family:var(--body); font-size:.74rem; letter-spacing:.2em; text-transform:uppercase; color:var(--ink-soft); margin:0 0 10px; font-weight:600}
+.works h3.next{margin-top:32px}
+.works ul{list-style:none; margin:0; padding:0}
+.works li{padding:11px 0; border-bottom:1px solid var(--rule); font-size:.97rem; line-height:1.45}
+.works li:last-child{border-bottom:0}
+.works .src{display:block; margin-top:3px; font-size:.86rem; color:var(--ink-soft)}
+
 .offices{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:32px 48px}
 .office h3{font-family:var(--display); font-weight:600; font-size:1.25rem; margin:0 0 8px}
 .office address{font-style:normal; color:var(--ink-soft)}
@@ -143,7 +151,7 @@ footer p{margin:0; max-width:90ch}
 
 @media (max-width: 760px){
   section.brief .wrap{grid-template-columns:1fr; gap:12px; padding-block:44px}
-  .practice, .offices, .bio{grid-template-columns:1fr}
+  .practice, .offices, .bio, .works{grid-template-columns:1fr}
   .hero .wrap{padding-block:52px 44px}
   .mast .wrap{padding-block:10px; gap:6px 18px}
   .wordmark img{height:30px}
@@ -174,9 +182,9 @@ footer p{margin:0; max-width:90ch}
   <section class="hero">
     <div class="wrap">
       <h1>Litigation and counsel, built for the record.</h1>
-      <p>Bakline&trade; P.C. represents employees, nonprofits and businesses in California and the Pacific Northwest, before courts, arbitrators and the agencies that regulate them. The firm is based in Davis, California, with offices in Portland, Oregon and Spokane, Washington.</p>
+      <p>Bakline&trade; P.C. represents employees, nonprofits and businesses in California and Oregon, before courts, arbitrators and the agencies that regulate them. The firm is based in Davis, California, with offices in Portland, Oregon and Spokane, Washington.</p>
       <ul class="admits" aria-label="Bar admissions">
-        <li>California</li><li>Oregon</li><li>Washington</li><li>U.S. Court of Appeals, Ninth Circuit</li>
+        <li>California</li><li>Oregon</li><li>U.S. Court of Appeals, Ninth Circuit</li>
       </ul>
     </div>
   </section>
@@ -234,8 +242,8 @@ footer p{margin:0; max-width:90ch}
             <h3>Admissions</h3>
             <ul>
               <li>State Bar of California (No. 315431)</li>
-              <li>Oregon State Bar</li>
-              <li>Washington State Bar Association</li>
+              <li>Oregon State Bar (No. 251720)</li>
+              <li>Washington State Bar Association (No. 57947, inactive)</li>
               <li>U.S. District Courts for the Northern, Eastern, Central and Southern Districts of California</li>
               <li>U.S. Court of Appeals for the Ninth Circuit</li>
             </ul>
@@ -244,6 +252,32 @@ footer p{margin:0; max-width:90ch}
               <li>J.D. and LL.M., Lewis &amp; Clark Law School</li>
             </ul>
           </aside>
+          </div>
+        </div>
+        <div class="works">
+          <div>
+            <h3>Publications</h3>
+            <ul>
+              <li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6951461" rel="noopener">Material Risk: Climate-Risk Disclosure and the Capital Markets</a><span class="src"><em>SSRN</em>, July 2026</span></li>
+              <li>CA Supreme Court&rsquo;s Ruling in <em>Make UC a Good Neighbor</em> Is a Turning Point for CEQA and Student Housing Projects<span class="src">CEB <em>DailyNews</em>, August 30, 2024</span></li>
+              <li><a href="https://www.dailyjournal.com/article/379528-state-supreme-court-sides-with-legislature-uc-regents-people-are-not-pollution-under-ceqa" rel="noopener">State Supreme Court sides with legislature, UC Regents &ndash; people are not pollution under CEQA</a><span class="src"><em>Daily Journal</em>, July 1, 2024</span></li>
+              <li><a href="https://www.dailyjournal.com/article/377679-state-supreme-court-must-decide-whether-people-are-pollution-under-ceqa" rel="noopener">State Supreme Court must decide whether people are pollution under CEQA</a><span class="src"><em>Daily Journal</em>, March 18, 2024</span></li>
+              <li><a href="https://www.dailyjournal.com/article/374928-social-noise-is-not-an-environmental-impact" rel="noopener">Social noise is not an environmental impact</a><span class="src"><em>Daily Journal</em>, September 26, 2023</span></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Commentary</h3>
+            <ul>
+              <li>Health plan tobacco surcharges and workplace surveillance<span class="src"><em>On the Move with Dan Ronan</em>, SiriusXM, December 17, 2026. <a style="white-space:nowrap" href="/assets/kline-siriusxm-2026-12-17.mp3">Listen (0:33)</a></span></li>
+              <li><a href="https://www.washingtontimes.com/news/2026/dec/15/public-nuisance-lawsuits-data-centers-face-steep-legal-hurdles/" rel="noopener">Public nuisance lawsuits against data centers</a><span class="src"><em>The Washington Times</em>, December 15, 2026</span></li>
+              <li><a href="https://www.inc.com/javier-david/texas-wont-enforce-the-federal-hemp-ban-that-doesnt-mean-businesses-are-safe/91435950" rel="noopener">Texas and the federal hemp ban</a><span class="src"><em>Inc.</em>, December 2026</span></li>
+              <li><a href="https://www.newsweek.com/whats-hidden-in-the-government-funding-bill-trump-just-signed-12820136" rel="noopener">The Copyright Office and the federal funding bill</a><span class="src"><em>Newsweek</em>, December 2026</span></li>
+            </ul>
+            <h3 class="next">Continuing Legal Education</h3>
+            <ul>
+              <li>What CEQA Practitioners Need to Know About Recent Housing Laws<span class="src">Moderator, CEB Real Property Institute: CEQA Workshop, September 5, 2025</span></li>
+              <li><a href="https://learning.ceb.com/course/california-supreme-court-review-make-uc-a-good-neighbor-v-regents-of-the" rel="noopener">California Supreme Court Review: <em>Make UC a Good Neighbor v. Regents of the University of California</em></a><span class="src">Presenter, Continuing Education of the Bar (CEB), August 26, 2024</span></li>
+            </ul>
           </div>
         </div>
       </div>
